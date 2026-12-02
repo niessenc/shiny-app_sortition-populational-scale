@@ -349,7 +349,7 @@ about_page <- tabPanel(
     'This <a href="https://shiny.posit.co/" target="_blank">Shiny-R</a> application aims at rendering accessible to a broader
     audience the calculation of sortition likelihoods and exhaustion limits of institutionalized mini-publics in
     political entities depending on their population size. It follows from a scientific article published in <a href="https://doi.org/10.1007/s11135-026-03186-y" target="_blank">Quality & Quantity</a>. The author-version of this article can be
-    accessed openly on <a href="https://www.researchgate.net/profile/Christoph-Niessen-2" target="_blank">ResearchGate</a>. The research was funded by the Research Foundation Flanders (FWO, grant n°1274924N).'
+    accessed openly on <a href="https://www.researchgate.net/publication/418689154_Efficacy_vs_diversity_sortition_and_populational_scale_effects_in_institutionalized_citizen_deliberation" target="_blank">ResearchGate</a>. The research was funded by the Research Foundation Flanders (FWO, grant n°1274924N).'
   ), 
   
   about_paragraph("globe2",
@@ -373,7 +373,7 @@ about_page <- tabPanel(
   ),
   
   about_paragraph("arrow-clockwise",
-    'Last update: 1st December 2026.'
+    'Last update: 2nd December 2026.'
   ),
 )
 
